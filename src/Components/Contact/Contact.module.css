@@ -1,0 +1,172 @@
+/* Section Wrapper */
+.contactSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Form Wrapper */
+.formWrapper {
+  flex: 1.2;
+}
+
+/* Form */
+.contactForm {
+  background: #fff;
+  padding: 35px 30px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contactForm h2 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+/* Two-column row */
+.nameRow {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+}
+
+/* Input groups */
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.inputGroup label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.inputGroup input,
+.inputGroup textarea {
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.inputGroup input:focus,
+.inputGroup textarea:focus {
+  border: 1px solid #4f46e5;
+}
+
+/* Submit button */
+.submitBtn {
+  margin-top: 10px;
+  padding: 12px 20px;
+  background: #4f46e5;
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.submitBtn:hover {
+  background: #3730a3;
+  transform: translateY(-2px);
+}
+
+/* Contact Info */
+.infoWrapper {
+  flex: 0.8;
+  background: #f9fafb;
+  padding: 30px 25px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+}
+
+.infoWrapper h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.infoWrapper p {
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #555;
+}
+
+/* ========================= */
+/* Responsive Design */
+/* ========================= */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .contactSection {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 30px;
+    padding: 40px 15px;
+  }
+
+  .nameRow {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .contactForm h2 {
+    font-size: 24px;
+  }
+
+  .infoWrapper h3 {
+    font-size: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .contactForm {
+    padding: 25px 20px;
+    gap: 15px;
+  }
+
+  .contactForm h2 {
+    font-size: 22px;
+  }
+
+  .inputGroup input,
+  .inputGroup textarea {
+    font-size: 13px;
+    padding: 10px 12px;
+  }
+
+  .submitBtn {
+    font-size: 14px;
+    padding: 10px 16px;
+  }
+
+  .infoWrapper {
+    padding: 20px;
+  }
+
+  .infoWrapper h3 {
+    font-size: 18px;
+  }
+
+  .infoWrapper p {
+    font-size: 14px;
+  }
+}
